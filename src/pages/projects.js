@@ -19,6 +19,20 @@ export default function Projects() {
         <main className="overflow-y-hidden">
             <section className="relative px-10 sm:px-30 pt-20 pb-10">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 my-10">
+                    <WindowLink href="/projects/pocket-pneuma" className="popn-theme">
+                        <h3>
+                            <strong>Pocket Pneuma</strong>
+                        </h3>
+                        <p>
+                            A mobile app and desktop web application for a prayer support resource, with a focus on accessibility for users with executive function difficulties.
+                            <br/><br/>
+                            <img className="project-window-img window-image" src="/assets/projects/popn-card.png" />
+                            <br/>
+                            <span className="lighter-text">
+                                Figma | React | React Native
+                            </span>
+                        </p>
+                    </WindowLink>
                     <WindowLink href="/projects/iajes-website-revamp" className="iajes-theme">
                         <h3>
                             <strong>IAJES Website Revamp</strong>

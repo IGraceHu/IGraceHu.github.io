@@ -102,6 +102,21 @@ export default function Home() {
                 <h2>Projects</h2>
             </WindowLink>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 my-10">
+                <WindowLink href="/projects/pocket-pneuma" className="popn-theme">
+                    <h3>
+                        <strong>Pocket Pneuma</strong>
+                    </h3>
+                    <p>
+                        A mobile app and desktop web application for a prayer support resource, with a focus on accessibility for users with executive function difficulties.
+                        <br/><br/>
+                        <img className="project-window-img window-image" src="/assets/projects/popn-card.png" />
+                        <br/>
+                        <span className="lighter-text">
+                            Figma | React | React Native
+                        </span>
+                    </p>
+                </WindowLink>
+
                 <WindowLink href="/projects/iajes-website-revamp" className="iajes-theme">
                     <h3>
                         <strong>IAJES Website Revamp</strong>
@@ -113,21 +128,6 @@ export default function Home() {
                         <br/>
                         <span className="lighter-text">
                             Lead UI Designer and Full Stack Developer
-                        </span>
-                    </p>
-                </WindowLink>
-
-                <WindowLink href="/projects/rolf-website-redesign" className="rolf-theme">
-                    <h3>
-                        <strong>River of Life Foundation Website Redesign</strong>
-                    </h3>
-                    <p>
-                        Redesign of a non-profit organization's website for a class assignment, with an emphasis on brand uniqueness and engagement.
-                        <br/><br/>
-                        <img className="project-window-img window-image" src="/assets/projects/rolf-card.png" />
-                        <br/>
-                        <span className="lighter-text">
-                            UI Design | Figma
                         </span>
                     </p>
                 </WindowLink>

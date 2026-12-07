@@ -170,6 +170,11 @@ a.link.active:hover {
   padding-bottom: 5px;
 }
 
+.window-container.no-float:hover {
+  padding-top: 5px;
+  padding-bottom: 0px;
+}
+
 .window {
     position: relative;
 
@@ -555,6 +560,10 @@ footer {
 @keyframes cloud-float {
     0% {padding-top: 0px; padding-bottom: 10px;}
     100% {padding-top: 10px; padding-bottom: 0px;}
+}
+
+.float-cloud {
+    animation: cloud-float 1s infinite alternate ease-in-out;
 }
 
 #about-bg {
